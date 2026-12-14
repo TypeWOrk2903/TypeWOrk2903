@@ -2,8 +2,8 @@
 
   <h3>Olá, sou o Job Mariano 👋🏾</h3>
   <p>
-    <strong>Desenvolvedor Full-Stack & UI/UX Designer</strong> em Angola 🇦🇴<br />
-    Construo sistemas web e aplicações móveis focadas em resolver problemas reais na <strong>Okulanda Lda.</strong>
+    <strong>Desenvolvedor Full-Stack Junior & UI/UX Designer</strong> em Angola 🇦🇴<br />
+     O Céu é o Limite para aquele que não Desiste de seus sonho
   </p>
 
   <p>
