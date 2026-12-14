@@ -31,18 +31,7 @@
 
 <table>
   <tr>
-    <td width="50%">
-      <strong>🎓 SGA — Gestão Educacional</strong><br />
-      Plataforma escolar completa com integração de pagamentos e cartões estudantis com QR Code.<br />
-      <sub><code>PHP</code> • <code>MySQL</code> • <code>JavaScript</code></sub>
-    </td>
-    <td width="50%">
-      <strong>💬 Plataforma Bulk SMS</strong><br />
-      Sistema automatizado de envio de SMS em massa com faturação de créditos via USSD.<br />
-      <sub><code>PHP</code> • <code>MariaDB</code> • <code>APIs</code></sub>
-    </td>
-  </tr>
-  <tr>
+      <tr>
     <td width="50%">
       <strong>🚦 Segurança no Trânsito</strong><br />
       Aplicação móvel interativa para educação rodoviária e direção defensiva.<br />
