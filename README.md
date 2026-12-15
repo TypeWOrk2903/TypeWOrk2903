@@ -7,10 +7,10 @@
   </p>
 
   <p>
-    <a href="https://linkedin.com/in/SEU-PERFIL" target="_blank">
+    <a href="https://linkedin.com/in/job-tchissuka-mariano-2614093a0" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:SEU-EMAIL@exemplo.com">
+    <a href="mailto:jobmariano26@gmail.com">
       <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
